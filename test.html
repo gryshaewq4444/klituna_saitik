@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Клітина — основа життя | Тест</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">🧬 Клітина</a>
+      <nav class="nav">
+        <a href="index.html">Головна</a>
+        <a href="material.html">Матеріал</a>
+        <a class="active" href="test.html">Тест</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <section class="page-title">
+      <p class="tag">Самоперевірка</p>
+      <h1>Тест з теми «Клітина — основа життя»</h1>
+      <p class="lead small">Оберіть одну правильну відповідь у кожному запитанні та натисніть кнопку «Перевірити результат».</p>
+    </section>
+
+    <form id="quiz" class="quiz card">
+      <div class="question">
+        <h3>1. Клітина — це:</h3>
+        <label><input type="radio" name="q1" value="0"> найбільша частина організму</label>
+        <label><input type="radio" name="q1" value="1"> найменша одиниця життя</label>
+      </div>
+
+      <div class="question">
+        <h3>2. Яка структура керує діяльністю клітини?</h3>
+        <label><input type="radio" name="q2" value="1"> ядро</label>
+        <label><input type="radio" name="q2" value="0"> цитоплазма</label>
+      </div>
+
+      <div class="question">
+        <h3>3. Що забезпечує обмін речовин між клітиною та середовищем?</h3>
+        <label><input type="radio" name="q3" value="1"> клітинна мембрана</label>
+        <label><input type="radio" name="q3" value="0"> ядро</label>
+      </div>
+
+      <div class="question">
+        <h3>4. У якій частині клітини відбуваються основні життєві процеси?</h3>
+        <label><input type="radio" name="q4" value="1"> у цитоплазмі</label>
+        <label><input type="radio" name="q4" value="0"> у мембрані</label>
+      </div>
+
+      <div class="question">
+        <h3>5. Які клітини мають хлоропласти?</h3>
+        <label><input type="radio" name="q5" value="1"> рослинні</label>
+        <label><input type="radio" name="q5" value="0"> тваринні</label>
+      </div>
+
+      <div class="question">
+        <h3>6. Чи мають тваринні клітини клітинну стінку?</h3>
+        <label><input type="radio" name="q6" value="0"> так</label>
+        <label><input type="radio" name="q6" value="1"> ні</label>
+      </div>
+
+      <div class="question">
+        <h3>7. Що містить спадкову інформацію?</h3>
+        <label><input type="radio" name="q7" value="1"> ядро</label>
+        <label><input type="radio" name="q7" value="0"> мембрана</label>
+      </div>
+
+      <div class="question">
+        <h3>8. Скільки клітин приблизно має організм людини?</h3>
+        <label><input type="radio" name="q8" value="0"> тисячі</label>
+        <label><input type="radio" name="q8" value="1"> трильйони</label>
+      </div>
+
+      <button class="btn primary" type="submit">Перевірити результат</button>
+      <button class="btn secondary" type="reset">Очистити відповіді</button>
+      <div id="result" class="result" aria-live="polite"></div>
+    </form>
+  </main>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
